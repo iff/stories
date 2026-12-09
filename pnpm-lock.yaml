@@ -2714,8 +2714,8 @@ packages:
     resolution: {integrity: sha512-42AtmgqjV+X1VpdOfyTGOYRi0/zsoLqtXQckTmqTeybT+BDIbM/Guxo7x3pE2vtpr1ok6xRqM9OpBe+Jyoqyww==}
     engines: {node: '>=18'}
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -3232,10 +3232,10 @@ snapshots:
       '@graphql-tools/utils': 10.11.0(graphql@16.12.0)
       '@whatwg-node/disposablestack': 0.0.6
       graphql: 16.12.0
-      graphql-ws: 6.0.6(graphql@16.12.0)(ws@8.22.0)
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      graphql-ws: 6.0.6(graphql@16.12.0)(ws@8.23.1)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -3249,10 +3249,10 @@ snapshots:
       '@graphql-tools/utils': 10.11.0(graphql@16.12.0)
       '@whatwg-node/disposablestack': 0.0.6
       graphql: 16.12.0
-      graphql-ws: 6.0.6(graphql@16.12.0)(ws@8.22.0)
-      isows: 1.0.7(ws@8.22.0)
+      graphql-ws: 6.0.6(graphql@16.12.0)(ws@8.23.1)
+      isows: 1.0.7(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - bufferutil
@@ -3295,9 +3295,9 @@ snapshots:
       '@graphql-tools/utils': 12.1.0(graphql@16.12.0)
       '@types/ws': 8.18.2
       graphql: 16.12.0
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -3426,10 +3426,10 @@ snapshots:
       '@whatwg-node/fetch': 0.10.13
       '@whatwg-node/promise-helpers': 1.3.2
       graphql: 16.12.0
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       sync-fetch: 0.6.0-2
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@types/node'
@@ -3449,10 +3449,10 @@ snapshots:
       '@whatwg-node/fetch': 0.10.13
       '@whatwg-node/promise-helpers': 1.3.2
       graphql: 16.12.0
-      isomorphic-ws: 5.0.0(ws@8.22.0)
+      isomorphic-ws: 5.0.0(ws@8.23.1)
       sync-fetch: 0.6.0-2
       tslib: 2.8.1
-      ws: 8.22.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - '@fastify/websocket'
       - '@types/node'
@@ -4697,11 +4697,11 @@ snapshots:
       graphql: 16.12.0
       tslib: 2.8.1
 
-  graphql-ws@6.0.6(graphql@16.12.0)(ws@8.22.0):
+  graphql-ws@6.0.6(graphql@16.12.0)(ws@8.23.1):
     dependencies:
       graphql: 16.12.0
     optionalDependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
   graphql@16.12.0: {}
 
@@ -4832,13 +4832,13 @@ snapshots:
 
   is-windows@1.0.2: {}
 
-  isomorphic-ws@5.0.0(ws@8.22.0):
+  isomorphic-ws@5.0.0(ws@8.23.1):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
-  isows@1.0.7(ws@8.22.0):
+  isows@1.0.7(ws@8.23.1):
     dependencies:
-      ws: 8.22.0
+      ws: 8.23.1
 
   jest-worker@27.5.1:
     dependencies:
@@ -5925,7 +5925,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.1.2
 
-  ws@8.22.0: {}
+  ws@8.23.1: {}
 
   y18n@5.0.8: {}
 
